@@ -13,17 +13,17 @@
 **Issue Type**: Runtime exception.
 **Notes**: The average calculation divides by `len(numbers) - 5`, which is zero after five inputs. Non-numeric input also raises a `ValueError`.
 
-## Bug 4 – [bug4.py](bug4.py)
+## Bug 4 – [bug4.c](bug4.c)
 **Intended Behavior**: Print number combinations from 00 to 99 and calculate the factorial of a number.
 **Issue Type**: Off-by-one error.
 **Notes**: The factorial loop stops before multiplying by `number`, so the result for 5 is 24 instead of 120.
 
-## Bug 5 – [bug5.py](bug5.py)
+## Bug 5 – [bug5.js](bug5.js)
 **Intended Behavior**: Add shopping-cart prices, calculate tax, and print the subtotal, tax, and total.
 **Issue Type**: Data type misuse.
-**Notes**: The prices are strings, so adding them to the integer subtotal raises a `TypeError`.
+**Notes**: The prices are strings, so `+=` concatenates them instead of adding numeric values. Converting the subtotal to a number for tax calculation produces `NaN`.
 
-## Bug 6 – [bug6.py](bug6.py)
+## Bug 6 – [bug6.js](bug6.js)
 **Intended Behavior**: Find and print the highest score in a list.
 **Issue Type**: Library misuse.
-**Notes**: `list.sort()` sorts the list in place and returns `None`, so indexing `ordered_scores` raises a `TypeError`.
+**Notes**: `Array.prototype.sort()` sorts numbers as strings by default, so the final item is not necessarily the highest numeric score.
