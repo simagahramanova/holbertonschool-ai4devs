@@ -22,3 +22,8 @@
 **Intended Behavior** : Calculating circumference, area
 **Issue Type** TypeError
 **Notes**  Type conversion not handled properly
+
+## Bug 6-bug6.js
+**Intended Behaviour**: Calculate the sum of two numbers, Calculate the average of an array of numbers.
+**Issue Type**: Syntax Error, Incorrect punctuation and delimiters.
+**Notes**:The for loop is missing a closing parenthesis.
