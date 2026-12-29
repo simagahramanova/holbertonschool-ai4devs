@@ -1,6 +1,6 @@
 ## Bug 1 -  bug1.py
 **Intended Behavior** : Two Functions that are intended to calculate sum and average.
-**Issue Type** Syntax Error.
+**Issue Type** Off by one Error
 **Notes**  No colon after def calculate_sum(a,b).
 
 ## Bug 2 - bug2.py
