@@ -3,7 +3,7 @@
 **Issue Type** Off by one Error
 **Notes**  No colon after def calculate_sum(a,b).
 
-## Bug 7 – bug7.c
+## Bug 2 – bug2.c
 
 **Intended Behavior**: Calculate and display the sum and average of an integer array.
 **Issue Type**: Off-by-one error, logical error, and potential runtime error.
