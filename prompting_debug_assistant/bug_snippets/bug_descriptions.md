@@ -3,10 +3,11 @@
 **Issue Type** Off by one Error
 **Notes**  No colon after def calculate_sum(a,b).
 
-## Bug 2 - bug2.py
-**Intended Behavior** : Total Price and Discounted price calculation.
-**Issue Type** Logical Error.
-**Notes**  Discount is not subtracted and total does not add the total prices.
+## Bug 7 – bug7.c
+
+**Intended Behavior**: Calculate and display the sum and average of an integer array.
+**Issue Type**: Off-by-one error, logical error, and potential runtime error.
+**Notes**: The loop accesses an array element beyond its valid range because it uses i <= size. The total is overwritten instead of accumulated. The average function also does not handle a zero size.
 
 ## Bug 3 - bug3.py
 **Intended Behavior** : Calculating Total and Average from user input.
