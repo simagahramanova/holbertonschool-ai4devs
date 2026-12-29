@@ -1,4 +1,7 @@
 def highest_scores(scores):
+    if not scores:
+        raise ValueError("scores must not be empty")
+
     ordered_scores = scores.sort()
     return ordered_scores[-1]
 
