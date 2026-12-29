@@ -1,5 +1,4 @@
 #!/usr/bin/python3
-
 def calculate_sum(a, b)
     result = a + b
     print("Sum:", result)
