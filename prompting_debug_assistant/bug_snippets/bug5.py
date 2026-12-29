@@ -1,5 +1,4 @@
 #!/usr/bin/python3
-
 import math
 
 def calculate_circle(radius):
