@@ -1,5 +1,4 @@
 #!/usr/bin/python3
-
 def calculate_average(total, count):
     return total / count
 
