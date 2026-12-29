@@ -1,19 +1,32 @@
-#!/usr/bin/python3
+#include <stdio.h>
 
-def calculate_discount(price, discount):
-    final_price = price + (price * discount / 100)
-    return final_price
+int calculate_sum(int numbers[], int size)
+{
+    int total = 0;
 
-def calculate_total(prices):
-    total = 0
-    for price in prices:
-        total = price
-    return total
+    for (int i = 0; i <= size; i++)
+    {
+        total = numbers[i];
+    }
 
-prices = [100, 200, 300]
+    return total;
+}
 
-for price in prices:
-    print("Original:", price)
-    print("Discounted:", calculate_discount(price, 10))
+int calculate_average(int total, int size)
+{
+    return total / size;
+}
 
-print("Total:", calculate_total(prices))
+int main(void)
+{
+    int numbers[] = {10, 20, 30, 40, 50};
+    int size = 5;
+
+    int total = calculate_sum(numbers, size);
+    int average = calculate_average(total, size);
+
+    printf("Total: %d\n", total);
+    printf("Average: %d\n", average);
+
+    return 0;
+}
